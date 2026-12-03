@@ -91,6 +91,15 @@ between the GBA and the browser client.
 - Complete KiCad 10 design files
 - Manufacturing Gerber package
 
+## Enclosure Options
+
+![GB-LINK-USB v1.4 boards in translucent enclosures](extras/gb-link-usb-cases.jpg)
+
+v1.4 keeps the v1.0 board outline (23.2 mm × 36.05 mm) and the exact positions of
+the USB-C connector, the Link port and the SWD header, so enclosures that already
+fit v1.0 also fit v1.4 without modification. Translucent shells — clear, blue,
+green and smoke — show the status LED and the board silkscreen.
+
 ## Hardware Revision History
 
 | Revision | Status | Summary |
@@ -284,6 +293,7 @@ Always confirm the cable selection in the client before starting a link mode.
 |-- extras/
 |   |-- gb-link-usb-top.png      Top-side render of the v1.4 board
 |   |-- gb-link-usb-bot.png      Bottom-side render of the v1.4 board
+|   |-- gb-link-usb-cases.jpg    v1.4 boards in translucent enclosures
 |   |-- gbc.jpg                  Game Boy Printer emulation test
 |   |-- gba1.jpg                 GBA multiboot test
 |   `-- gba2.jpg                 GBA cartridge-data transfer test
